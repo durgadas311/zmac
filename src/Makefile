@@ -1,6 +1,8 @@
 # On Mac OSX gcc is required as clang complains bitterly about the old style
 # C delarations used.
 
+CFLAGS=-g
+CPPFLAGS=-g
 CC=gcc
 CXX=g++
 DEP=zmac.o mio.o doc.o zi80dis.o

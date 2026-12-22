@@ -1442,7 +1442,7 @@ void Zi80dis::Disassemble(const unsigned char *mem, int pc, bool memPointsToInst
 	if (code->args & WD) m_attrMask |= attrWord;
 	if (code->args & IN) m_attrMask |= attrIn;
 	if (code->args & OT) m_attrMask |= attrOut;
-	if (code->name[0] == 'j' && code->name[1] == 'p')
+	if (code->name && code->name[0] == 'j' && code->name[1] == 'p')
 	{
 		m_attrMask |= code->name[3] == '(' ? attrJumpReg : attrJump;
 	}
